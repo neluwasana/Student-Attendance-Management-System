@@ -14,6 +14,8 @@ Data Storage Using Local Storage
 User-Friendly Interface
 
 Technologies Used
+<h3>Frontend</h3>
+<img src="https://skillicons.dev/icons?i=html,css,js" /> <br>
 
 HTML5
 
